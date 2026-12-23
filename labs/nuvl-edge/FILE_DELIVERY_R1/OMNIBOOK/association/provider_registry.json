@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "providers": {
+    "PROVIDER_B": {
+      "key_id": "sha256:d0555d72168b3a0a63ce9bbe002445203f32c4e56ea253ba77442515af7d5fb3",
+      "public_key_file": "trust/provider_b_public.pem"
+    }
+  }
+}
