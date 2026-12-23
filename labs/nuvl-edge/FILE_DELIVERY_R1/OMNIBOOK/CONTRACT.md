@@ -1,0 +1,1 @@
+Provider-controlled file delivery. Recorder observes signed boundary events without granting authority. Deterministic application validation only. ARTEX excluded. Historical evidence preserved.
