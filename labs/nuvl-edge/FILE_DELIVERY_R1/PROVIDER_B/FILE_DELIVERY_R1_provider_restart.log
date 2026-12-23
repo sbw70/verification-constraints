@@ -1,0 +1,6 @@
+{"event": "FILE_PROVIDER_READY", "ledger_head": "6c0a95330f9f86a175aeff3d6efd8dfce983215a0a324994b5cffe1448bee6ed", "ledger_seq": 5, "receiver_url": "http://192.168.1.120:9091/file", "request_repr": "61dcd210ce9a716a620c77eea7851499dcd9c94f94cf31336615e6bd1c55580a"}
+PROVIDER_B START operation_id=1e0b87c8cc33247bbb612cd37200df33017c44fc8fa35c3e246b87f0c007f9be authorization_id=62e5bc70954dd751826d853505fe2de720218e20994e9f0f2632b0066590dc60 sent=True
+{"authorization_id": "62e5bc70954dd751826d853505fe2de720218e20994e9f0f2632b0066590dc60", "event": "FILE_RECEIPT_ACKNOWLEDGED", "sha256": "57a9cfa132a199d0f5e869d71e05cdbe1cd9dc4f937a925ec8c448bef9c43e0a", "size": 22, "status": "received"}
+PROVIDER_B EXECUTED operation_id=1e0b87c8cc33247bbb612cd37200df33017c44fc8fa35c3e246b87f0c007f9be authorization_id=62e5bc70954dd751826d853505fe2de720218e20994e9f0f2632b0066590dc60 local_seq=1
+PROVIDER_B COMPLETE operation_id=1e0b87c8cc33247bbb612cd37200df33017c44fc8fa35c3e246b87f0c007f9be authorization_id=62e5bc70954dd751826d853505fe2de720218e20994e9f0f2632b0066590dc60 sent=True
+PROVIDER_B DENY operation_id=1e0b87c8cc33247bbb612cd37200df33017c44fc8fa35c3e246b87f0c007f9be reason=auth_spent authorization_id=62e5bc70954dd751826d853505fe2de720218e20994e9f0f2632b0066590dc60 sent=True
