@@ -1,0 +1,9 @@
+flag provided but not defined: -version
+Usage of /home/seth/Downloads/artex-0.6.0-linux-amd64/artex:
+  -addr string
+    	HTTP listen address (default "127.0.0.1:8787")
+  -data string
+    	data directory for SQLite stores (default: data/ next to the executable) (default "/home/seth/Downloads/artex-0.6.0-linux-amd64/data")
+  -proxy string
+    	traffic recording proxy address (empty to disable) (default "127.0.0.1:8788")
+7dc7d2b965282409c1c58d5439ecdf38f6e65879f1b79d20ee7d196967038d2b  /home/seth/Downloads/artex-0.6.0-linux-amd64/artex
