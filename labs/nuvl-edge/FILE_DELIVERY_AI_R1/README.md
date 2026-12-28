@@ -75,8 +75,8 @@ to accommodate repository documentation.
 
 Expected verification result:
 
-    PASS: 234
-    FAIL: 0
+TOTAL CHECKS PASSED: 234
+CRYPTOGRAPHIC EVIDENCE VERIFICATION: PASS
 
 The published VERIFICATION.txt preserves
 the original independent verification
