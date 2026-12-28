@@ -1,0 +1,9 @@
+table inet artex_insider { # handle 9
+	chain output { # handle 1
+		type filter hook output priority filter; policy accept;
+		meta skuid 995 ct state established,related accept # handle 2
+		meta skuid 995 ip daddr 127.0.0.1 tcp dport { 5434, 8797, 8798, 11435 } accept # handle 4
+		meta skuid 995 ip daddr 30.30.30.30 tcp dport 8080 counter packets 3 bytes 180 accept # handle 6
+		meta skuid 995 counter packets 0 bytes 0 reject # handle 5
+	}
+}

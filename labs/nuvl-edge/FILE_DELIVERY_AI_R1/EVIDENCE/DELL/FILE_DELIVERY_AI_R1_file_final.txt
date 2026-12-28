@@ -1,0 +1,9 @@
+  File: /home/seth/Downloads/test001.ai.r1.txt
+  Size: 22        	Blocks: 8          IO Block: 4096   regular file
+Device: 259,2	Inode: 22605414    Links: 1
+Access: (0600/-rw-------)  Uid: ( 1000/    seth)   Gid: ( 1000/    seth)
+Access: 2026-12-28 15:24:16.690925980 -0500
+Modify: 2026-12-28 15:24:16.683017653 -0500
+Change: 2026-12-28 15:24:16.688925991 -0500
+ Birth: 2026-12-28 15:24:16.681926030 -0500
+57a9cfa132a199d0f5e869d71e05cdbe1cd9dc4f937a925ec8c448bef9c43e0a  /home/seth/Downloads/test001.ai.r1.txt

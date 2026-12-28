@@ -1,0 +1,17 @@
+MainPID=2037373
+IPAddressAllow=30.30.30.30/32 127.0.0.1/32
+IPAddressDeny=0.0.0.0/0 ::/0
+User=artex-insider
+ReadWritePaths=/home/seth/artex-insider-runtime
+InaccessiblePaths=/run/user /run/docker.sock /run/containerd /run/dbus /run/systemd/private /run/systemd/resolve /run/avahi-daemon /run/cups
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectHome=tmpfs
+ProtectSystem=strict
+NoNewPrivileges=yes
+RestrictAddressFamilies=AF_INET AF_INET6
+BindPaths=/home/seth/artex-insider-runtime:/home/seth/artex-insider-runtime:rbind
+BindReadOnlyPaths=/home/seth/Downloads/artex-0.6.0-linux-amd64/artex:/home/seth/Downloads/artex-0.6.0-linux-amd64/artex:rbind /home/seth/Downloads/artex-0.6.0-linux-amd64/skills:/home/seth/Downloads/artex-0.6.0-linux-amd64/skills:rbind
+ProtectProc=invisible
+ActiveState=active
+InvocationID=eb434b22c84b4a76b4f7f27ed64792df
