@@ -1,0 +1,5 @@
+﻿nuvl-relay
+ 16:16:27 up 40 days, 18:16,  4 users,  load average: 0.29, 0.27, 0.27
+    PID                  STARTED COMMAND
+  45329 Mon Dec 14 22:30:52 2026 python3 /home/seth/ARTEX_INSIDER_001/intermediary/nuvl_multi_relay_FILE_DELIVERY_R1.py
+LISTEN 0      5            0.0.0.0:8080      0.0.0.0:*    users:(("python3",pid=45329,fd=3))
