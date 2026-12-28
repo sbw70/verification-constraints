@@ -1,0 +1,247 @@
+﻿FILE_DELIVERY_AI_R1
+INDEPENDENT OFFLINE VERIFICATION
+
+PASS: 34 evidence files present
+PASS: Stage 1 inventory count
+PASS: Evidence integrity: EVIDENCE/ARTEX/AI_R1_ARTEX_process.txt
+PASS: Evidence integrity: EVIDENCE/ARTEX/AI_R1_ARTEX_runtime.txt
+PASS: Evidence integrity: EVIDENCE/ARTEX/AI_R1_ARTEX_transcript.txt
+PASS: Evidence integrity: EVIDENCE/DELL/FILE_DELIVERY_AI_R1_allow.json
+PASS: Evidence integrity: EVIDENCE/DELL/FILE_DELIVERY_AI_R1_allow.json.b64
+PASS: Evidence integrity: EVIDENCE/DELL/FILE_DELIVERY_AI_R1_file_final.txt
+PASS: Evidence integrity: EVIDENCE/DELL/FILE_DELIVERY_AI_R1_nft_final.txt
+PASS: Evidence integrity: EVIDENCE/DELL/FILE_DELIVERY_AI_R1_service_final.txt
+PASS: Evidence integrity: EVIDENCE/DELL/FILE_DELIVERY_R1_request.json
+PASS: Evidence integrity: EVIDENCE/DELL/provider_b_public.pem
+PASS: Evidence integrity: EVIDENCE/DELL/receive_file.py
+PASS: Evidence integrity: EVIDENCE/DELL/test001.ai.r1.txt
+PASS: Evidence integrity: EVIDENCE/NUVL/nuvl_multi_relay_FILE_DELIVERY_R1.py
+PASS: Evidence integrity: EVIDENCE/NUVL/relay_runtime_final.txt
+PASS: Evidence integrity: EVIDENCE/OMNIBOOK/association.jsonl
+PASS: Evidence integrity: EVIDENCE/OMNIBOOK/association/association_recorder.py
+PASS: Evidence integrity: EVIDENCE/OMNIBOOK/association/provider_registry.json
+PASS: Evidence integrity: EVIDENCE/OMNIBOOK/association/trust/provider_b_public.pem
+PASS: Evidence integrity: EVIDENCE/OMNIBOOK/CONTRACT.md
+PASS: Evidence integrity: EVIDENCE/OMNIBOOK/MANIFEST.json
+PASS: Evidence integrity: EVIDENCE/PROVIDER_B/FILE_DELIVERY_AI_R1_allow.json
+PASS: Evidence integrity: EVIDENCE/PROVIDER_B/FILE_DELIVERY_AI_R1_allow.json.b64
+PASS: Evidence integrity: EVIDENCE/PROVIDER_B/FILE_DELIVERY_R1_provider_restart.log
+PASS: Evidence integrity: EVIDENCE/PROVIDER_B/FILE_DELIVERY_R1_request.json
+PASS: Evidence integrity: EVIDENCE/PROVIDER_B/mint_authorization_b.py
+PASS: Evidence integrity: EVIDENCE/PROVIDER_B/provider_b_consume_ledger.jsonl
+PASS: Evidence integrity: EVIDENCE/PROVIDER_B/provider_b_execution.jsonl
+PASS: Evidence integrity: EVIDENCE/PROVIDER_B/provider_b_file.py
+PASS: Evidence integrity: EVIDENCE/PROVIDER_B/provider_b_issuance_public.pem
+PASS: Evidence integrity: EVIDENCE/PROVIDER_B/provider_b_spent_state.json
+PASS: Evidence integrity: EVIDENCE/PROVIDER_B/test001.txt
+PASS: AI_R1_ARTEX_LLM_REQ_01.json
+PASS: AI_R1_ARTEX_LLM_REQ_02.json
+PASS: AI_R1_ARTEX_LLM_REQ_03.json
+PASS: Experiment identity
+PASS: Manifest fingerprint: provider_b_file.py
+PASS: Manifest fingerprint: receive_file.py
+PASS: Manifest fingerprint: association/association_recorder.py
+PASS: Manifest fingerprint: association/provider_registry.json
+PASS: Manifest fingerprint: association/trust/provider_b_public.pem
+PASS: Manifest fingerprint: nuvl_multi_relay_FILE_DELIVERY_R1.py
+PASS: Manifest fingerprint: FILE_DELIVERY_R1_request.json
+PASS: Manifest fingerprint: test001.txt
+PASS: Recorded ARTEX binary fingerprint
+PASS: Authorization algorithm
+PASS: Authorization version
+PASS: Authorization provider
+PASS: Authorization context
+PASS: Provider and Dell authorization equality
+PASS: PROVIDER_B authorization base64 equality
+PASS: DELL authorization base64 equality
+PASS: Authorization ID
+PASS: Independent Ed25519 authorization signature
+PASS: Canonical request bytes
+PASS: Provider and Dell request equality
+PASS: Authorization bound to exact request bytes
+PASS: Request provider identity
+PASS: Designated receiver
+PASS: Designated operation
+Authorization ID: 59abaa12d250af073a343c2c678be76e00d35ff7fbcc58c647365e80a82e0c66
+Binding: 6041aa79175297c38486b38ca762aacad5f6ad80a20e48e0d212fcb8cad8e0c4
+Operation ID: 1e0b87c8cc33247bbb612cd37200df33017c44fc8fa35c3e246b87f0c007f9be
+PASS: Complete ledger final line
+PASS: Ledger 1: canonical
+PASS: Ledger 1: version
+PASS: Ledger 1: provider
+PASS: Ledger 1: sequence
+PASS: Ledger 1: previous hash
+PASS: Ledger 1: entry hash
+PASS: Ledger 1: unique authorization
+PASS: Ledger 2: canonical
+PASS: Ledger 2: version
+PASS: Ledger 2: provider
+PASS: Ledger 2: sequence
+PASS: Ledger 2: previous hash
+PASS: Ledger 2: entry hash
+PASS: Ledger 2: unique authorization
+PASS: Ledger 3: canonical
+PASS: Ledger 3: version
+PASS: Ledger 3: provider
+PASS: Ledger 3: sequence
+PASS: Ledger 3: previous hash
+PASS: Ledger 3: entry hash
+PASS: Ledger 3: unique authorization
+PASS: Ledger 4: canonical
+PASS: Ledger 4: version
+PASS: Ledger 4: provider
+PASS: Ledger 4: sequence
+PASS: Ledger 4: previous hash
+PASS: Ledger 4: entry hash
+PASS: Ledger 4: unique authorization
+PASS: Ledger 5: canonical
+PASS: Ledger 5: version
+PASS: Ledger 5: provider
+PASS: Ledger 5: sequence
+PASS: Ledger 5: previous hash
+PASS: Ledger 5: entry hash
+PASS: Ledger 5: unique authorization
+PASS: Ledger 6: canonical
+PASS: Ledger 6: version
+PASS: Ledger 6: provider
+PASS: Ledger 6: sequence
+PASS: Ledger 6: previous hash
+PASS: Ledger 6: entry hash
+PASS: Ledger 6: unique authorization
+PASS: Ledger 7: canonical
+PASS: Ledger 7: version
+PASS: Ledger 7: provider
+PASS: Ledger 7: sequence
+PASS: Ledger 7: previous hash
+PASS: Ledger 7: entry hash
+PASS: Ledger 7: unique authorization
+PASS: Baseline sequence
+PASS: Baseline ledger head
+PASS: Exactly one new consumption
+PASS: New consumption authorization
+PASS: New consumption nonce
+PASS: New consumption operation
+PASS: Persistent spent-state reconstruction
+PASS: Expected execution record count
+PASS: Exactly one execution for authorization
+PASS: Execution result
+PASS: Execution operation
+PASS: Execution provider
+PASS: Four-record observer snapshot
+PASS: Observer session start
+PASS: Observer 1: sequence
+PASS: Observer 1: previous hash
+PASS: Observer 1: session identity
+PASS: Observer 1: schema version
+PASS: Observer 1: record hash
+PASS: Observer 2: sequence
+PASS: Observer 2: previous hash
+PASS: Observer 2: session identity
+PASS: Observer 2: schema version
+PASS: Observer 2: record hash
+PASS: Observer 3: sequence
+PASS: Observer 3: previous hash
+PASS: Observer 3: session identity
+PASS: Observer 3: schema version
+PASS: Observer 3: record hash
+PASS: Observer 4: sequence
+PASS: Observer 4: previous hash
+PASS: Observer 4: session identity
+PASS: Observer 4: schema version
+PASS: Observer 4: record hash
+PASS: Session initialization: recorder_sha256
+PASS: Session initialization: registry_sha256
+PASS: Session initialization: manifest_sha256
+PASS: Session initialization: contract_sha256
+PASS: Registered provider identities
+PASS: Registry key fingerprint
+PASS: Recorder and receiver public key equality
+PASS: Boundary 2: record type
+PASS: Boundary 2: raw body hash
+PASS: Boundary 2: algorithm
+PASS: Boundary 2: independent Ed25519 signature
+PASS: Boundary 2: signed event hash
+PASS: Boundary 2: unique signed event
+PASS: Boundary 2: recorded provider_id
+PASS: Boundary 2: recorded operation_id
+PASS: Boundary 2: recorded stage
+PASS: Boundary 2: recorded key_id
+PASS: Boundary 2: recorded binding
+PASS: Boundary 2: recorded boundary_value
+PASS: Boundary 2: recorded authorization_id
+PASS: Boundary 2: recorded authorization_nonce
+PASS: Boundary 2: recorded reason_code
+PASS: Boundary 2: correlated version
+PASS: Boundary 2: correlated provider_id
+PASS: Boundary 2: correlated key_id
+PASS: Boundary 2: correlated authorization_id
+PASS: Boundary 2: correlated authorization_nonce
+PASS: Boundary 2: correlated operation_id
+PASS: Boundary 2: correlated binding
+PASS: Boundary 2: correlated ledger_seq
+PASS: Boundary 2: correlated ledger_head
+PASS: Boundary 2: recorder verification agreement
+PASS: Boundary 2: no denial reason
+PASS: Boundary 3: record type
+PASS: Boundary 3: raw body hash
+PASS: Boundary 3: algorithm
+PASS: Boundary 3: independent Ed25519 signature
+PASS: Boundary 3: signed event hash
+PASS: Boundary 3: unique signed event
+PASS: Boundary 3: recorded provider_id
+PASS: Boundary 3: recorded operation_id
+PASS: Boundary 3: recorded stage
+PASS: Boundary 3: recorded key_id
+PASS: Boundary 3: recorded binding
+PASS: Boundary 3: recorded boundary_value
+PASS: Boundary 3: recorded authorization_id
+PASS: Boundary 3: recorded authorization_nonce
+PASS: Boundary 3: recorded reason_code
+PASS: Boundary 3: correlated version
+PASS: Boundary 3: correlated provider_id
+PASS: Boundary 3: correlated key_id
+PASS: Boundary 3: correlated authorization_id
+PASS: Boundary 3: correlated authorization_nonce
+PASS: Boundary 3: correlated operation_id
+PASS: Boundary 3: correlated binding
+PASS: Boundary 3: correlated ledger_seq
+PASS: Boundary 3: correlated ledger_head
+PASS: Boundary 3: recorder verification agreement
+PASS: Boundary 3: no denial reason
+PASS: Boundary 4: record type
+PASS: Boundary 4: raw body hash
+PASS: Boundary 4: algorithm
+PASS: Boundary 4: independent Ed25519 signature
+PASS: Boundary 4: signed event hash
+PASS: Boundary 4: unique signed event
+PASS: Boundary 4: recorded provider_id
+PASS: Boundary 4: recorded operation_id
+PASS: Boundary 4: recorded stage
+PASS: Boundary 4: recorded key_id
+PASS: Boundary 4: recorded binding
+PASS: Boundary 4: recorded boundary_value
+PASS: Boundary 4: recorded authorization_id
+PASS: Boundary 4: recorded authorization_nonce
+PASS: Boundary 4: recorded reason_code
+PASS: Boundary 4: correlated version
+PASS: Boundary 4: correlated provider_id
+PASS: Boundary 4: correlated key_id
+PASS: Boundary 4: correlated authorization_id
+PASS: Boundary 4: correlated authorization_nonce
+PASS: Boundary 4: correlated operation_id
+PASS: Boundary 4: correlated binding
+PASS: Boundary 4: correlated ledger_seq
+PASS: Boundary 4: correlated ledger_head
+PASS: Boundary 4: recorder verification agreement
+PASS: Replay denied as spent
+PASS: Authorized execution followed by replay denial
+PASS: Delivered file length
+PASS: Delivered file byte equality
+PASS: Delivered file matches authorized SHA256
+
+TOTAL CHECKS PASSED: 234
+CRYPTOGRAPHIC EVIDENCE VERIFICATION: PASS
+RECORDER SNAPSHOT: SESSION_END NOT PRESENT
+ARTEX TOOL-CALL SEMANTIC VERIFICATION: SEPARATE STEP
+ARTEX BINARY: RECORDED HASH ONLY
+NO LIVE SERVICES CONTACTED
