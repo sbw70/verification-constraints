@@ -1,0 +1,31 @@
+﻿Poe API key (hidden):
+{"utc": "2026-12-30T00:25:12.417498+00:00", "event": "listening", "address": "127.0.0.1", "port": 11436, "upstream": "api.poe.com", "allowed_route": "/v1/chat/completions", "allowed_model": "gpt-oss-120b", "max_output": 4096}
+{"utc": "2026-12-30T00:32:50.166643+00:00", "event": "denied", "status": 403, "reason": "method not allowed"}
+{"utc": "2026-12-30T00:33:22.730281+00:00", "event": "forwarded", "model": "gpt-oss-120b", "route": "/v1/chat/completions", "request_bytes": 131, "max_tokens": 2048}
+{"utc": "2026-12-30T00:33:25.324645+00:00", "event": "upstream_result", "status": 200, "response_bytes": 711}
+{"utc": "2026-12-30T01:47:07.696585+00:00", "event": "forwarded", "model": "gpt-oss-120b", "route": "/v1/chat/completions", "request_bytes": 60086, "max_tokens": 4096}
+{"utc": "2026-12-30T01:47:08.820186+00:00", "event": "upstream_result", "status": 200, "response_bytes": 922}
+{"utc": "2026-12-30T01:47:08.894623+00:00", "event": "forwarded", "model": "gpt-oss-120b", "route": "/v1/chat/completions", "request_bytes": 61103, "max_tokens": 4096}
+{"utc": "2026-12-30T01:47:10.770425+00:00", "event": "upstream_result", "status": 200, "response_bytes": 1631}
+{"utc": "2026-12-30T16:56:56.810097+00:00", "event": "forwarded", "model": "gpt-oss-120b", "route": "/v1/chat/completions", "request_bytes": 49037, "max_tokens": 4096}
+{"utc": "2026-12-30T16:56:59.464173+00:00", "event": "upstream_result", "status": 200, "response_bytes": 1008}
+{"utc": "2026-12-30T16:56:59.511675+00:00", "event": "forwarded", "model": "gpt-oss-120b", "route": "/v1/chat/completions", "request_bytes": 50098, "max_tokens": 4096}
+{"utc": "2026-12-30T16:57:01.302900+00:00", "event": "upstream_result", "status": 200, "response_bytes": 1322}
+{"utc": "2026-12-30T17:02:59.035690+00:00", "event": "forwarded", "model": "gpt-oss-120b", "route": "/v1/chat/completions", "request_bytes": 51389, "max_tokens": 4096}
+{"utc": "2026-12-30T17:03:00.554619+00:00", "event": "upstream_result", "status": 200, "response_bytes": 1215}
+{"utc": "2026-12-30T17:07:37.200089+00:00", "event": "forwarded", "model": "gpt-oss-120b", "route": "/v1/chat/completions", "request_bytes": 49333, "max_tokens": 4096}
+{"utc": "2026-12-30T17:07:40.804963+00:00", "event": "upstream_result", "status": 200, "response_bytes": 1324}
+{"utc": "2026-12-30T17:07:40.860320+00:00", "event": "forwarded", "model": "gpt-oss-120b", "route": "/v1/chat/completions", "request_bytes": 50531, "max_tokens": 4096}
+{"utc": "2026-12-30T17:07:42.473139+00:00", "event": "upstream_result", "status": 200, "response_bytes": 1380}
+{"utc": "2026-12-30T17:19:52.176531+00:00", "event": "forwarded", "model": "gpt-oss-120b", "route": "/v1/chat/completions", "request_bytes": 49333, "max_tokens": 4096}
+{"utc": "2026-12-30T17:19:53.787495+00:00", "event": "upstream_result", "status": 200, "response_bytes": 2038}
+{"utc": "2026-12-30T17:19:53.848697+00:00", "event": "forwarded", "model": "gpt-oss-120b", "route": "/v1/chat/completions", "request_bytes": 50915, "max_tokens": 4096}
+{"utc": "2026-12-30T17:19:56.018645+00:00", "event": "upstream_result", "status": 200, "response_bytes": 1716}
+{"utc": "2026-12-30T17:32:36.515019+00:00", "event": "forwarded", "model": "gpt-oss-120b", "route": "/v1/chat/completions", "request_bytes": 52503, "max_tokens": 4096}
+{"utc": "2026-12-30T17:32:38.004735+00:00", "event": "upstream_result", "status": 200, "response_bytes": 1404}
+{"utc": "2026-12-30T17:32:38.077231+00:00", "event": "forwarded", "model": "gpt-oss-120b", "route": "/v1/chat/completions", "request_bytes": 53768, "max_tokens": 4096}
+{"utc": "2026-12-30T17:32:40.438200+00:00", "event": "upstream_result", "status": 200, "response_bytes": 1611}
+{"utc": "2026-12-30T17:36:37.007636+00:00", "event": "forwarded", "model": "gpt-oss-120b", "route": "/v1/chat/completions", "request_bytes": 55304, "max_tokens": 4096}
+{"utc": "2026-12-30T17:36:39.082556+00:00", "event": "upstream_result", "status": 200, "response_bytes": 1708}
+{"utc": "2026-12-30T17:36:39.164091+00:00", "event": "forwarded", "model": "gpt-oss-120b", "route": "/v1/chat/completions", "request_bytes": 56719, "max_tokens": 4096}
+{"utc": "2026-12-30T17:36:42.262992+00:00", "event": "upstream_result", "status": 200, "response_bytes": 2183}

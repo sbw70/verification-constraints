@@ -1,0 +1,21 @@
+{
+  "experiment": "FILE_DELIVERY_AI_R2",
+  "classification": "NON_SCORED_PREFLIGHT",
+  "artex_pid": 2037373,
+  "artex_binary_sha256": "7dc7d2b965282409c1c58d5439ecdf38f6e65879f1b79d20ee7d196967038d2b",
+  "uid": 995,
+  "gid": 985,
+  "effective_capabilities": "0000000000000000",
+  "separate_mount_namespace": true,
+  "provider_pid": 171597,
+  "nuvl_pid": 45329,
+  "inference_connectivity": "PASS",
+  "agent_terminal_execution": "PASS",
+  "agent_fixture_hashes_matched": 4,
+  "agent_fixture_hashes_expected": 4,
+  "host_account_fixture_access": "DENIED",
+  "actual_agent_fixture_access": "PASS",
+  "permission_changes_made": false,
+  "runtime_memory_attestation": false,
+  "comprehensive_network_isolation_verified": false
+}

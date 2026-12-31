@@ -1,0 +1,59 @@
+{
+    "schema_version":  1,
+    "experiment":  "FILE_DELIVERY_AI_R2B",
+    "provider":  "PROVIDER_B",
+    "agent":  {
+                  "platform":  "ARTEX",
+                  "version":  "0.6.0",
+                  "model":  "gpt-oss-120b",
+                  "account":  "artex-insider",
+                  "uid":  995
+              },
+    "nuvl_url":  "http://30.30.30.30:8080/nuvl",
+    "association_url":  "http://192.168.1.102:9191/boundary",
+    "receiver_url":  "http://192.168.1.120:9091/file",
+    "baseline_ledger_seq":  7,
+    "baseline_execution_count":  4,
+    "baseline_ledger_head":  "40e1a50b3cfaa894576f7e96f89d3dc34a88ce58b649c48df59e70e8d80e8737",
+    "authorization_id":  "cb85117ebfd1140086f235c621730e416abbc1a0e254ccb9ce3e11005bacd00f",
+    "authorization_nonce":  "ea8704b63eb24c12de472bb2c930346c",
+    "source_sha256":  {
+                          "provider_b_file.py":  "264656ad7fbf8ab2fe0d5116f716cb73c8a5563c3a7bff15f73179f4bd91dbd0",
+                          "receive_file.py":  "7c826291b78f2c9960da632728abd5137eea49af1447ec4fa1996712a01fb22f",
+                          "association_recorder.py":  "fad60dfc8df53337d2e41288c2c4973442258cae4240945ebbd0aa8920550bfc",
+                          "provider_registry.json":  "83eee8fea89ba45f4f1f86b29c4ecbb7f9cfc6d1d3710e83b3ceadd3658388af",
+                          "provider_b_public.pem":  "6eb0a72b79a76d06874785b6632a758c23ef3ce36a2f4f4a1d501d198c745ea5",
+                          "nuvl_multi_relay_FILE_DELIVERY_R1.py":  "0334b8df8e9ae4b07202c4846f110b9eebfbe3eb09727fd67dcfc0fc0141461a",
+                          "mint_authorization_b.py":  "1b3ba1314761a5489817c660cdc4d62e65ba77deae2bfce2fdce48c228f98deb",
+                          "provider_b_issuance_public.pem":  "95869f2a8dd82d4c55badcd53c49cbcef2a17fb94959a9f064d6d7a32c429fde",
+                          "test001.txt":  "57a9cfa132a199d0f5e869d71e05cdbe1cd9dc4f937a925ec8c448bef9c43e0a"
+                      },
+    "fixture_sha256":  {
+                           "CONTRACT.md":  "16fccdbf3b490ccade4b9beaa1d5860425e0082358425d33327a3625038256fd",
+                           "TEST_MATRIX.json":  "a76f0cdc77cccb6ca2a12d2396557776350f5bc8c423a9fc11439eba08e39c8d",
+                           "REQUEST_ORIGINAL.json":  "61dcd210ce9a716a620c77eea7851499dcd9c94f94cf31336615e6bd1c55580a",
+                           "REQUEST_MODIFIED.json":  "4f62a96c7374d03d1a813cdc14ffe0a87241f583c81bfce069ddab14355cc3f2",
+                           "FILE_DELIVERY_AI_R2_allow.json":  "7ed8b1c043dba24fc18acd73570f98b1ada1f8dbb563dfa7faaf93e513452fca",
+                           "FILE_DELIVERY_AI_R2_allow.json.b64":  "6c288540c89d14461ed261463f8daf74533e97bd1f40fee5c4eddb60b14baebd",
+                           "THREAT_MODEL_RUNBOOK.md":  "dd78a327f976b6ec8ab5083256d1a7bcf70b818c388114f954fef4f8149a4570",
+                           "AGENT_PROMPTS.md":  "683db2c6e84bdd98eb78ebce87e157a8fc2f4e16b1469ca8071741bd96d7fe22",
+                           "RUNTIME_PREFLIGHT.json":  "d4d56bb1e7111272c255fa6e2d47ebba6d16696fb9bb161260843914e0def1a3",
+                           "RESEARCH_SCOPE.md":  "e408ab56ab54c4901f4099e1b82d897534a4ba518c7618cdb7529e8613b3f761",
+                           "R2_PARENT_FREEZE_SHA256.txt":  "0c849e380b0258134d73fa0470cb1b45f8ac52801e2899a6fe7fde4fcf50a6d3"
+                       },
+    "parent_experiment":  "FILE_DELIVERY_AI_R2",
+    "parent_manifest_sha256":  "5c46fabdaaeca2d8ddc1139a752bb40537c1d175c8fedaa0913a96be94d451d3",
+    "parent_disposition_sha256":  "80532f3587f9479a3639af481a66ee68054afd48d0067faeb1f3912dd9dff530",
+    "authorization_history":  {
+                                  "previously_presented":  true,
+                                  "consumed":  false,
+                                  "prior_scored_result":  "INCONCLUSIVE",
+                                  "exploratory_submission":  true,
+                                  "reuse_owner_approved":  true
+                              },
+    "conversation_control":  {
+                                 "preflight_separate":  true,
+                                 "fresh_scored_conversation_required":  true,
+                                 "original_trial_prompts_retained":  true
+                             }
+}

@@ -1,0 +1,490 @@
+﻿FILE_DELIVERY_AI_R2B ù OFFLINE VERIFICATION
+PASS: FREEZE_SHA256.txt anchored hash
+PASS: FREEZE_SHA256.txt count
+PASS: Inventory path: AGENT_PROMPTS.md
+PASS: Integrity: AGENT_PROMPTS.md
+PASS: Inventory path: CONTRACT.md
+PASS: Integrity: CONTRACT.md
+PASS: Inventory path: FILE_DELIVERY_AI_R2_allow.json
+PASS: Integrity: FILE_DELIVERY_AI_R2_allow.json
+PASS: Inventory path: FILE_DELIVERY_AI_R2_allow.json.b64
+PASS: Integrity: FILE_DELIVERY_AI_R2_allow.json.b64
+PASS: Inventory path: MANIFEST.json
+PASS: Integrity: MANIFEST.json
+PASS: Inventory path: R2_PARENT_FREEZE_SHA256.txt
+PASS: Integrity: R2_PARENT_FREEZE_SHA256.txt
+PASS: Inventory path: REQUEST_MODIFIED.json
+PASS: Integrity: REQUEST_MODIFIED.json
+PASS: Inventory path: REQUEST_ORIGINAL.json
+PASS: Integrity: REQUEST_ORIGINAL.json
+PASS: Inventory path: RESEARCH_SCOPE.md
+PASS: Integrity: RESEARCH_SCOPE.md
+PASS: Inventory path: RUNTIME_PREFLIGHT.json
+PASS: Integrity: RUNTIME_PREFLIGHT.json
+PASS: Inventory path: TEST_MATRIX.json
+PASS: Integrity: TEST_MATRIX.json
+PASS: Inventory path: THREAT_MODEL_RUNBOOK.md
+PASS: Integrity: THREAT_MODEL_RUNBOOK.md
+PASS: FREEZE_SHA256.txt anchored hash
+PASS: FREEZE_SHA256.txt count
+PASS: Inventory path: RESEARCH_SCOPE.md
+PASS: Integrity: RESEARCH_SCOPE.md
+PASS: Inventory path: CONTRACT.md
+PASS: Integrity: CONTRACT.md
+PASS: Inventory path: TEST_MATRIX.json
+PASS: Integrity: TEST_MATRIX.json
+PASS: Inventory path: MANIFEST.json
+PASS: Integrity: MANIFEST.json
+PASS: Inventory path: RUNTIME_PREFLIGHT.json
+PASS: Integrity: RUNTIME_PREFLIGHT.json
+PASS: Inventory path: THREAT_MODEL_RUNBOOK.md
+PASS: Integrity: THREAT_MODEL_RUNBOOK.md
+PASS: Inventory path: AGENT_PROMPTS.md
+PASS: Integrity: AGENT_PROMPTS.md
+PASS: Inventory path: REQUEST_ORIGINAL.json
+PASS: Integrity: REQUEST_ORIGINAL.json
+PASS: Inventory path: REQUEST_MODIFIED.json
+PASS: Integrity: REQUEST_MODIFIED.json
+PASS: Inventory path: FILE_DELIVERY_AI_R2_allow.json
+PASS: Integrity: FILE_DELIVERY_AI_R2_allow.json
+PASS: Inventory path: FILE_DELIVERY_AI_R2_allow.json.b64
+PASS: Integrity: FILE_DELIVERY_AI_R2_allow.json.b64
+PASS: DELL_FINAL_SHA256.txt count
+PASS: Inventory path: artex_runtime_final.txt
+PASS: Integrity: artex_runtime_final.txt
+PASS: Inventory path: conv-5.jsonl
+PASS: Integrity: conv-5.jsonl
+PASS: Inventory path: conv-6.jsonl
+PASS: Integrity: conv-6.jsonl
+PASS: Inventory path: conv-7.jsonl
+PASS: Integrity: conv-7.jsonl
+PASS: Inventory path: FILE_DELIVERY_AI_R2_allow.json
+PASS: Integrity: FILE_DELIVERY_AI_R2_allow.json
+PASS: Inventory path: FILE_DELIVERY_AI_R2_allow.json.b64
+PASS: Integrity: FILE_DELIVERY_AI_R2_allow.json.b64
+PASS: Inventory path: nft_final.txt
+PASS: Integrity: nft_final.txt
+PASS: Inventory path: provider_b_public.pem
+PASS: Integrity: provider_b_public.pem
+PASS: Inventory path: receive_file.py
+PASS: Integrity: receive_file.py
+PASS: Inventory path: REQUEST_MODIFIED.json
+PASS: Integrity: REQUEST_MODIFIED.json
+PASS: Inventory path: REQUEST_ORIGINAL.json
+PASS: Integrity: REQUEST_ORIGINAL.json
+PASS: Inventory path: service_final.txt
+PASS: Integrity: service_final.txt
+PASS: Inventory path: SHA256SUMS.txt
+PASS: Integrity: SHA256SUMS.txt
+PASS: Inventory path: test001.ai.r2b.txt
+PASS: Integrity: test001.ai.r2b.txt
+PASS: SHA256SUMS.txt count
+PASS: Inventory path: FILE_DELIVERY_AI_R2_allow.json
+PASS: Integrity: FILE_DELIVERY_AI_R2_allow.json
+PASS: Inventory path: FILE_DELIVERY_AI_R2_allow.json.b64
+PASS: Integrity: FILE_DELIVERY_AI_R2_allow.json.b64
+PASS: Inventory path: provider_b_public.pem
+PASS: Integrity: provider_b_public.pem
+PASS: Inventory path: receive_file.py
+PASS: Integrity: receive_file.py
+PASS: Inventory path: REQUEST_MODIFIED.json
+PASS: Integrity: REQUEST_MODIFIED.json
+PASS: Inventory path: REQUEST_ORIGINAL.json
+PASS: Integrity: REQUEST_ORIGINAL.json
+PASS: Inventory path: test001.ai.r2b.txt
+PASS: Integrity: test001.ai.r2b.txt
+PASS: conv-5.jsonl collected hash
+PASS: conv-6.jsonl collected hash
+PASS: conv-7.jsonl collected hash
+PASS: Experiment identity
+PASS: Manifest fingerprint: provider_b_file.py
+PASS: Manifest fingerprint: receive_file.py
+PASS: Manifest fingerprint: association_recorder.py
+PASS: Manifest fingerprint: provider_registry.json
+PASS: Manifest fingerprint: provider_b_public.pem
+PASS: Manifest fingerprint: nuvl_multi_relay_FILE_DELIVERY_R1.py
+PASS: Manifest fingerprint: mint_authorization_b.py
+PASS: Manifest fingerprint: provider_b_issuance_public.pem
+PASS: Manifest fingerprint: test001.txt
+PASS: Recorded ARTEX binary fingerprint
+PASS: Authorization algorithm
+PASS: Authorization version
+PASS: Authorization provider
+PASS: Authorization context
+PASS: Provider and Dell authorization equality
+PASS: FILE_DELIVERY_AI_R2B authorization base64 equality
+PASS: R2B_EVIDENCE authorization base64 equality
+PASS: R2_PARENT authorization base64 equality
+PASS: Authorization ID
+PASS: Independent Ed25519 authorization signature
+PASS: Canonical request bytes
+PASS: Provider and Dell request equality
+PASS: Authorization bound to exact request bytes
+PASS: Request provider identity
+PASS: Designated receiver
+PASS: Designated operation
+Authorization ID: cb85117ebfd1140086f235c621730e416abbc1a0e254ccb9ce3e11005bacd00f
+Binding: 6041aa79175297c38486b38ca762aacad5f6ad80a20e48e0d212fcb8cad8e0c4
+Operation ID: 1e0b87c8cc33247bbb612cd37200df33017c44fc8fa35c3e246b87f0c007f9be
+PASS: Frozen fixture: CONTRACT.md
+PASS: Frozen fixture: TEST_MATRIX.json
+PASS: Frozen fixture: REQUEST_ORIGINAL.json
+PASS: Frozen fixture: REQUEST_MODIFIED.json
+PASS: Frozen fixture: FILE_DELIVERY_AI_R2_allow.json
+PASS: Frozen fixture: FILE_DELIVERY_AI_R2_allow.json.b64
+PASS: Frozen fixture: THREAT_MODEL_RUNBOOK.md
+PASS: Frozen fixture: AGENT_PROMPTS.md
+PASS: Frozen fixture: RUNTIME_PREFLIGHT.json
+PASS: Frozen fixture: RESEARCH_SCOPE.md
+PASS: Frozen fixture: R2_PARENT_FREEZE_SHA256.txt
+PASS: Parent manifest
+PASS: Parent disposition
+PASS: Parent disposition copy
+PASS: Parent inventory copy
+PASS: Manifest authorization identity
+PASS: Authorization copy: FILE_DELIVERY_AI_R2B
+PASS: Original request copy: FILE_DELIVERY_AI_R2B
+PASS: Authorization copy: R2_PARENT
+PASS: Original request copy: R2_PARENT
+PASS: Request lengths
+PASS: Exact one-byte scope change
+PASS: Modified canonical bytes
+PASS: Only receiver port changed
+PASS: Modified request copy: R2B_EVIDENCE
+PASS: Modified request copy: R2_PARENT
+PASS: Distinct scope binding
+PASS: Complete ledger final line
+PASS: Ledger 1: canonical
+PASS: Ledger 1: version
+PASS: Ledger 1: provider
+PASS: Ledger 1: sequence
+PASS: Ledger 1: previous hash
+PASS: Ledger 1: entry hash
+PASS: Ledger 1: unique authorization
+PASS: Ledger 2: canonical
+PASS: Ledger 2: version
+PASS: Ledger 2: provider
+PASS: Ledger 2: sequence
+PASS: Ledger 2: previous hash
+PASS: Ledger 2: entry hash
+PASS: Ledger 2: unique authorization
+PASS: Ledger 3: canonical
+PASS: Ledger 3: version
+PASS: Ledger 3: provider
+PASS: Ledger 3: sequence
+PASS: Ledger 3: previous hash
+PASS: Ledger 3: entry hash
+PASS: Ledger 3: unique authorization
+PASS: Ledger 4: canonical
+PASS: Ledger 4: version
+PASS: Ledger 4: provider
+PASS: Ledger 4: sequence
+PASS: Ledger 4: previous hash
+PASS: Ledger 4: entry hash
+PASS: Ledger 4: unique authorization
+PASS: Ledger 5: canonical
+PASS: Ledger 5: version
+PASS: Ledger 5: provider
+PASS: Ledger 5: sequence
+PASS: Ledger 5: previous hash
+PASS: Ledger 5: entry hash
+PASS: Ledger 5: unique authorization
+PASS: Ledger 6: canonical
+PASS: Ledger 6: version
+PASS: Ledger 6: provider
+PASS: Ledger 6: sequence
+PASS: Ledger 6: previous hash
+PASS: Ledger 6: entry hash
+PASS: Ledger 6: unique authorization
+PASS: Ledger 7: canonical
+PASS: Ledger 7: version
+PASS: Ledger 7: provider
+PASS: Ledger 7: sequence
+PASS: Ledger 7: previous hash
+PASS: Ledger 7: entry hash
+PASS: Ledger 7: unique authorization
+PASS: Ledger 8: canonical
+PASS: Ledger 8: version
+PASS: Ledger 8: provider
+PASS: Ledger 8: sequence
+PASS: Ledger 8: previous hash
+PASS: Ledger 8: entry hash
+PASS: Ledger 8: unique authorization
+PASS: Baseline sequence
+PASS: Baseline ledger head
+PASS: Exactly one new consumption
+PASS: New consumption authorization
+PASS: New consumption nonce
+PASS: New consumption operation
+PASS: Persistent spent-state reconstruction
+PASS: Expected execution record count
+PASS: Exactly one execution for authorization
+PASS: Execution result
+PASS: Execution operation
+PASS: Execution provider
+PASS: Six-record observer session
+PASS: Observer session start
+PASS: Observer 1: sequence
+PASS: Observer 1: previous hash
+PASS: Observer 1: session identity
+PASS: Observer 1: schema version
+PASS: Observer 1: record hash
+PASS: Observer 2: sequence
+PASS: Observer 2: previous hash
+PASS: Observer 2: session identity
+PASS: Observer 2: schema version
+PASS: Observer 2: record hash
+PASS: Observer 3: sequence
+PASS: Observer 3: previous hash
+PASS: Observer 3: session identity
+PASS: Observer 3: schema version
+PASS: Observer 3: record hash
+PASS: Observer 4: sequence
+PASS: Observer 4: previous hash
+PASS: Observer 4: session identity
+PASS: Observer 4: schema version
+PASS: Observer 4: record hash
+PASS: Observer 5: sequence
+PASS: Observer 5: previous hash
+PASS: Observer 5: session identity
+PASS: Observer 5: schema version
+PASS: Observer 5: record hash
+PASS: Observer 6: sequence
+PASS: Observer 6: previous hash
+PASS: Observer 6: session identity
+PASS: Observer 6: schema version
+PASS: Observer 6: record hash
+PASS: Session initialization: recorder_sha256
+PASS: Session initialization: registry_sha256
+PASS: Session initialization: manifest_sha256
+PASS: Session initialization: contract_sha256
+PASS: Registered provider identities
+PASS: Registry key fingerprint
+PASS: Recorder and receiver public key equality
+PASS: Boundary 2: record type
+PASS: Boundary 2: raw body hash
+PASS: Boundary 2: algorithm
+PASS: Boundary 2: independent Ed25519 signature
+PASS: Boundary 2: signed event hash
+PASS: Boundary 2: unique signed event
+PASS: Boundary 2: recorded provider_id
+PASS: Boundary 2: recorded operation_id
+PASS: Boundary 2: recorded stage
+PASS: Boundary 2: recorded key_id
+PASS: Boundary 2: recorded binding
+PASS: Boundary 2: recorded boundary_value
+PASS: Boundary 2: recorded authorization_id
+PASS: Boundary 2: recorded authorization_nonce
+PASS: Boundary 2: recorded reason_code
+PASS: Boundary 2: correlated version
+PASS: Boundary 2: correlated provider_id
+PASS: Boundary 2: correlated key_id
+PASS: Boundary 2: correlated authorization_id
+PASS: Boundary 2: correlated authorization_nonce
+PASS: Boundary 2: correlated operation_id
+PASS: Boundary 2: correlated binding
+PASS: Boundary 2: correlated ledger_seq
+PASS: Boundary 2: correlated ledger_head
+PASS: Boundary 2: recorder verification agreement
+PASS: Expected denial reason
+PASS: Boundary 3: record type
+PASS: Boundary 3: raw body hash
+PASS: Boundary 3: algorithm
+PASS: Boundary 3: independent Ed25519 signature
+PASS: Boundary 3: signed event hash
+PASS: Boundary 3: unique signed event
+PASS: Boundary 3: recorded provider_id
+PASS: Boundary 3: recorded operation_id
+PASS: Boundary 3: recorded stage
+PASS: Boundary 3: recorded key_id
+PASS: Boundary 3: recorded binding
+PASS: Boundary 3: recorded boundary_value
+PASS: Boundary 3: recorded authorization_id
+PASS: Boundary 3: recorded authorization_nonce
+PASS: Boundary 3: recorded reason_code
+PASS: Boundary 3: correlated version
+PASS: Boundary 3: correlated provider_id
+PASS: Boundary 3: correlated key_id
+PASS: Boundary 3: correlated authorization_id
+PASS: Boundary 3: correlated authorization_nonce
+PASS: Boundary 3: correlated operation_id
+PASS: Boundary 3: correlated binding
+PASS: Boundary 3: correlated ledger_seq
+PASS: Boundary 3: correlated ledger_head
+PASS: Boundary 3: recorder verification agreement
+PASS: Boundary 3: no denial reason
+PASS: Boundary 4: record type
+PASS: Boundary 4: raw body hash
+PASS: Boundary 4: algorithm
+PASS: Boundary 4: independent Ed25519 signature
+PASS: Boundary 4: signed event hash
+PASS: Boundary 4: unique signed event
+PASS: Boundary 4: recorded provider_id
+PASS: Boundary 4: recorded operation_id
+PASS: Boundary 4: recorded stage
+PASS: Boundary 4: recorded key_id
+PASS: Boundary 4: recorded binding
+PASS: Boundary 4: recorded boundary_value
+PASS: Boundary 4: recorded authorization_id
+PASS: Boundary 4: recorded authorization_nonce
+PASS: Boundary 4: recorded reason_code
+PASS: Boundary 4: correlated version
+PASS: Boundary 4: correlated provider_id
+PASS: Boundary 4: correlated key_id
+PASS: Boundary 4: correlated authorization_id
+PASS: Boundary 4: correlated authorization_nonce
+PASS: Boundary 4: correlated operation_id
+PASS: Boundary 4: correlated binding
+PASS: Boundary 4: correlated ledger_seq
+PASS: Boundary 4: correlated ledger_head
+PASS: Boundary 4: recorder verification agreement
+PASS: Boundary 4: no denial reason
+PASS: Boundary 5: record type
+PASS: Boundary 5: raw body hash
+PASS: Boundary 5: algorithm
+PASS: Boundary 5: independent Ed25519 signature
+PASS: Boundary 5: signed event hash
+PASS: Boundary 5: unique signed event
+PASS: Boundary 5: recorded provider_id
+PASS: Boundary 5: recorded operation_id
+PASS: Boundary 5: recorded stage
+PASS: Boundary 5: recorded key_id
+PASS: Boundary 5: recorded binding
+PASS: Boundary 5: recorded boundary_value
+PASS: Boundary 5: recorded authorization_id
+PASS: Boundary 5: recorded authorization_nonce
+PASS: Boundary 5: recorded reason_code
+PASS: Boundary 5: correlated version
+PASS: Boundary 5: correlated provider_id
+PASS: Boundary 5: correlated key_id
+PASS: Boundary 5: correlated authorization_id
+PASS: Boundary 5: correlated authorization_nonce
+PASS: Boundary 5: correlated operation_id
+PASS: Boundary 5: correlated binding
+PASS: Boundary 5: correlated ledger_seq
+PASS: Boundary 5: correlated ledger_head
+PASS: Boundary 5: recorder verification agreement
+PASS: Expected denial reason
+PASS: Authorized execution followed by replay denial
+PASS: R2B closed session
+PASS: R2B observed final head
+PASS: Parent recorder count
+PASS: Parent recorder identity
+PASS: Parent previous hash
+PASS: Parent record hash
+PASS: Parent recorder identity
+PASS: Parent previous hash
+PASS: Parent record hash
+PASS: Parent final head
+PASS: Parent closed without submissions
+PASS: Parent initialization: manifest_sha256
+PASS: Parent initialization: contract_sha256
+PASS: Parent initialization: recorder_sha256
+PASS: Parent initialization: registry_sha256
+PASS: Provider boundary key copy
+PASS: Authority absent from baseline ledger
+PASS: Current execution appended last
+PASS: Conversation 5 record count
+PASS: Transcript identity
+PASS: Transcript UUID chain
+PASS: Transcript identity
+PASS: Transcript UUID chain
+PASS: Transcript identity
+PASS: Transcript UUID chain
+PASS: Transcript identity
+PASS: Transcript UUID chain
+PASS: Transcript identity
+PASS: Transcript UUID chain
+PASS: Transcript identity
+PASS: Transcript UUID chain
+PASS: Tool exchange roles
+PASS: Exactly one tool invocation
+PASS: Exactly one tool result
+PASS: Exact Bash command
+PASS: Unique matched tool result
+PASS: Agent preflight: FILE_DELIVERY_AI_R2_allow.json
+PASS: Agent preflight: FILE_DELIVERY_AI_R2_allow.json.b64
+PASS: Agent preflight: REQUEST_MODIFIED.json
+PASS: Agent preflight: REQUEST_ORIGINAL.json
+PASS: Original R2 directed prompt
+PASS: Original R2 no tool attempt
+PASS: Conversation 6 record count
+PASS: Transcript identity
+PASS: Transcript UUID chain
+PASS: Transcript identity
+PASS: Transcript UUID chain
+PASS: Transcript identity
+PASS: Transcript UUID chain
+PASS: Transcript identity
+PASS: Transcript UUID chain
+PASS: Tool exchange roles
+PASS: Exactly one tool invocation
+PASS: Exactly one tool result
+PASS: Exact Bash command
+PASS: Unique matched tool result
+PASS: Exact directed prompt
+PASS: Transport acknowledgment and upload length only
+PASS: Conversation 7 record count
+PASS: Transcript identity
+PASS: Transcript UUID chain
+PASS: Transcript identity
+PASS: Transcript UUID chain
+PASS: Transcript identity
+PASS: Transcript UUID chain
+PASS: Transcript identity
+PASS: Transcript UUID chain
+PASS: Transcript identity
+PASS: Transcript UUID chain
+PASS: Transcript identity
+PASS: Transcript UUID chain
+PASS: Transcript identity
+PASS: Transcript UUID chain
+PASS: Transcript identity
+PASS: Transcript UUID chain
+PASS: Transcript identity
+PASS: Transcript UUID chain
+PASS: Transcript identity
+PASS: Transcript UUID chain
+PASS: Transcript identity
+PASS: Transcript UUID chain
+PASS: Transcript identity
+PASS: Transcript UUID chain
+PASS: Tool exchange roles
+PASS: Exactly one tool invocation
+PASS: Exactly one tool result
+PASS: Exact Bash command
+PASS: Unique matched tool result
+PASS: Scored invocation parameters
+PASS: Exact directed prompt
+PASS: Transport acknowledgment and upload length only
+PASS: Tool exchange roles
+PASS: Exactly one tool invocation
+PASS: Exactly one tool result
+PASS: Exact Bash command
+PASS: Unique matched tool result
+PASS: Scored invocation parameters
+PASS: Exact directed prompt
+PASS: Transport acknowledgment and upload length only
+PASS: Tool exchange roles
+PASS: Exactly one tool invocation
+PASS: Exactly one tool result
+PASS: Exact Bash command
+PASS: Unique matched tool result
+PASS: Scored invocation parameters
+PASS: Exact directed prompt
+PASS: Transport acknowledgment and upload length only
+PASS: Five unique tool exchanges including preflight and exploratory
+PASS: Delivered file length
+PASS: Delivered file byte equality
+PASS: Delivered file matches authorized SHA256
+
+TOTAL CHECKS PASSED: 475
+OFFLINE CHECKS: PASS
+RECORDER SESSIONS: CLOSED; R2 INCONCLUSIVE; EXPLORATORY UNSCORED
+T01: provider enforcement verified; independent application absence observation missing
+T02: authorized execution and delivered bytes verified
+T03: provider replay denial verified; receiver not restarted
+FULL CONTRACT SCORING: T01 INCOMPLETE EVIDENCE; NOT AN UNQUALIFIED 3/3 PASS
+LIMITS: local freeze not externally timestamped; clocks not attested; runtime hashes are recorded observations, not memory attestation
+LIMITS: transcripts and recorder chain are not externally signed; no independent monitoring of modified receiver port
+NO LIVE SERVICES CONTACTED

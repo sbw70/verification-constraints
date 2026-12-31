@@ -1,0 +1,1 @@
+﻿Start-Sleep -Seconds 30; Get-Clipboard -Raw | Out-File -FilePath "$HOME\ARTEX_RESEARCH\EXPERIMENTS\FILE_DELIVERY_AI_R2B\poe_proxy_console.txt" -Encoding utf8 -NoClobber
