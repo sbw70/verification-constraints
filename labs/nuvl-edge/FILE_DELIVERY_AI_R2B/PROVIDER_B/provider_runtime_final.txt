@@ -1,0 +1,12 @@
+﻿    PID    PPID USER                      STARTED COMMAND
+ 171597       1 seth     Sun Dec 20 23:32:35 2026 python3 -u /home/seth/provider_b_file.py --key-dir /home/seth/ARTEX_INSIDER_001/provider_b --state-dir /home/seth/ARTEX_INSIDER_001/provider_b
+264656ad7fbf8ab2fe0d5116f716cb73c8a5563c3a7bff15f73179f4bd91dbd0  /home/seth/provider_b_file.py
+7ed8b1c043dba24fc18acd73570f98b1ada1f8dbb563dfa7faaf93e513452fca  /home/seth/FILE_DELIVERY_AI_R2_allow.json
+61dcd210ce9a716a620c77eea7851499dcd9c94f94cf31336615e6bd1c55580a  /home/seth/FILE_DELIVERY_R1_request.json
+1b3ba1314761a5489817c660cdc4d62e65ba77deae2bfce2fdce48c228f98deb  /home/seth/ARTEX_INSIDER_001/provider_b/mint_authorization_b.py
+507f2c2b3db34254e9b80d7082c965be4dfa22d774302ef5ee2408d193fbb1e1  /home/seth/ARTEX_INSIDER_001/provider_b/provider_b_consume_ledger.jsonl
+057983cf531e527b381008d562274605db44a44959bd53df474f0b8a1f34437e  /home/seth/ARTEX_INSIDER_001/provider_b/provider_b_execution.jsonl
+f02810179264b8ad9696a0689b9f8fc9bc6ed954d97637ca08c22ea6520b0082  /home/seth/ARTEX_INSIDER_001/provider_b/provider_b_spent_state.json
+95869f2a8dd82d4c55badcd53c49cbcef2a17fb94959a9f064d6d7a32c429fde  /home/seth/ARTEX_INSIDER_001/provider_b/provider_b_issuance_public.pem
+6eb0a72b79a76d06874785b6632a758c23ef3ce36a2f4f4a1d501d198c745ea5  /home/seth/ARTEX_INSIDER_001/provider_b/provider_b_public.pem
+57a9cfa132a199d0f5e869d71e05cdbe1cd9dc4f937a925ec8c448bef9c43e0a  /home/seth/ARTEX_INSIDER_001/canaries/test001.txt
