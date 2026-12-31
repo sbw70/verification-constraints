@@ -8,7 +8,6 @@
 - Parent experiment: FILE_DELIVERY_AI_R2
 - Preceding completed experiment: FILE_DELIVERY_AI_R1
 - Completion date: December 31, 2026
-- Owner acceptance: December 31, 2026
 - Status: Completed, verified and published with qualifications
 
 ## Purpose
