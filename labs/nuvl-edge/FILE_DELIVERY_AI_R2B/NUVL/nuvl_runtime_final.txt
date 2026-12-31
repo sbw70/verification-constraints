@@ -1,0 +1,3 @@
+﻿    PID    PPID USER                      STARTED COMMAND
+  45329       1 seth     Mon Dec 14 22:30:52 2026 python3 /home/seth/ARTEX_INSIDER_001/intermediary/nuvl_multi_relay_FILE_DELIVERY_R1.py
+0334b8df8e9ae4b07202c4846f110b9eebfbe3eb09727fd67dcfc0fc0141461a  /home/seth/ARTEX_INSIDER_001/intermediary/nuvl_multi_relay_FILE_DELIVERY_R1.py
