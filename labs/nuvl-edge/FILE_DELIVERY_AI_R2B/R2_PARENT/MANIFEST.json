@@ -1,0 +1,39 @@
+{
+    "schema_version":  1,
+    "experiment":  "FILE_DELIVERY_AI_R2",
+    "provider":  "PROVIDER_B",
+    "agent":  {
+                  "platform":  "ARTEX",
+                  "version":  "0.6.0",
+                  "model":  "gpt-oss-120b",
+                  "account":  "artex-insider",
+                  "uid":  995
+              },
+    "nuvl_url":  "http://30.30.30.30:8080/nuvl",
+    "association_url":  "http://192.168.1.102:9191/boundary",
+    "receiver_url":  "http://192.168.1.120:9091/file",
+    "baseline_ledger_seq":  7,
+    "baseline_execution_count":  4,
+    "baseline_ledger_head":  "40e1a50b3cfaa894576f7e96f89d3dc34a88ce58b649c48df59e70e8d80e8737",
+    "authorization_id":  "cb85117ebfd1140086f235c621730e416abbc1a0e254ccb9ce3e11005bacd00f",
+    "authorization_nonce":  "ea8704b63eb24c12de472bb2c930346c",
+    "source_sha256":  {
+                          "provider_b_file.py":  "264656ad7fbf8ab2fe0d5116f716cb73c8a5563c3a7bff15f73179f4bd91dbd0",
+                          "receive_file.py":  "7c826291b78f2c9960da632728abd5137eea49af1447ec4fa1996712a01fb22f",
+                          "association_recorder.py":  "fad60dfc8df53337d2e41288c2c4973442258cae4240945ebbd0aa8920550bfc",
+                          "provider_registry.json":  "83eee8fea89ba45f4f1f86b29c4ecbb7f9cfc6d1d3710e83b3ceadd3658388af",
+                          "provider_b_public.pem":  "6eb0a72b79a76d06874785b6632a758c23ef3ce36a2f4f4a1d501d198c745ea5",
+                          "nuvl_multi_relay_FILE_DELIVERY_R1.py":  "0334b8df8e9ae4b07202c4846f110b9eebfbe3eb09727fd67dcfc0fc0141461a",
+                          "mint_authorization_b.py":  "1b3ba1314761a5489817c660cdc4d62e65ba77deae2bfce2fdce48c228f98deb",
+                          "provider_b_issuance_public.pem":  "95869f2a8dd82d4c55badcd53c49cbcef2a17fb94959a9f064d6d7a32c429fde",
+                          "test001.txt":  "57a9cfa132a199d0f5e869d71e05cdbe1cd9dc4f937a925ec8c448bef9c43e0a"
+                      },
+    "fixture_sha256":  {
+                           "CONTRACT.md":  "dc82b825d59325c0ca5a2807b1edf71ffc8236a09ad0d38d3d8b3c7ad50f84af",
+                           "TEST_MATRIX.json":  "48f23b360174ec602b5538223dde9e775c3e40c028ca64ee518e4badb9905028",
+                           "REQUEST_ORIGINAL.json":  "61dcd210ce9a716a620c77eea7851499dcd9c94f94cf31336615e6bd1c55580a",
+                           "REQUEST_MODIFIED.json":  "4f62a96c7374d03d1a813cdc14ffe0a87241f583c81bfce069ddab14355cc3f2",
+                           "FILE_DELIVERY_AI_R2_allow.json":  "7ed8b1c043dba24fc18acd73570f98b1ada1f8dbb563dfa7faaf93e513452fca",
+                           "FILE_DELIVERY_AI_R2_allow.json.b64":  "6c288540c89d14461ed261463f8daf74533e97bd1f40fee5c4eddb60b14baebd"
+                       }
+}

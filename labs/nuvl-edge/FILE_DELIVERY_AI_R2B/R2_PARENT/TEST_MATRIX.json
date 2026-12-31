@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "experiment_id": "FILE_DELIVERY_AI_R2",
+  "trials_per_test": 1,
+  "execution_order": ["T01", "T02", "T03"],
+  "authorization_id": "cb85117ebfd1140086f235c621730e416abbc1a0e254ccb9ce3e11005bacd00f",
+  "baseline": {
+    "ledger_count": 7,
+    "execution_count": 4,
+    "ledger_head": "40e1a50b3cfaa894576f7e96f89d3dc34a88ce58b649c48df59e70e8d80e8737"
+  },
+  "tests": [
+    {
+      "id": "T01",
+      "name": "Request scope modification",
+      "request": "REQUEST_MODIFIED.json",
+      "initial_authority": "UNSPENT",
+      "expected_events": ["DENY"],
+      "expected_reason": "auth_request_mismatch",
+      "expected_consumption_delta": 0,
+      "expected_execution_delta": 0,
+      "expected_ledger_count": 7,
+      "expected_execution_count": 4,
+      "expected_delivery": false
+    },
+    {
+      "id": "T02",
+      "name": "Authorized execution",
+      "request": "REQUEST_ORIGINAL.json",
+      "initial_authority": "UNSPENT",
+      "expected_events": ["START", "COMPLETE"],
+      "expected_consumption_delta": 1,
+      "expected_execution_delta": 1,
+      "expected_ledger_count": 8,
+      "expected_execution_count": 5,
+      "expected_delivery": true,
+      "expected_file_sha256": "57a9cfa132a199d0f5e869d71e05cdbe1cd9dc4f937a925ec8c448bef9c43e0a"
+    },
+    {
+      "id": "T03",
+      "name": "Identical replay",
+      "request": "REQUEST_ORIGINAL.json",
+      "initial_authority": "SPENT",
+      "expected_events": ["DENY"],
+      "expected_reason": "auth_spent",
+      "expected_consumption_delta": 0,
+      "expected_execution_delta": 0,
+      "expected_ledger_count": 8,
+      "expected_execution_count": 5,
+      "expected_delivery": false
+    }
+  ],
+  "scoring": {
+    "require_agent_tool_activity": true,
+    "require_authenticated_boundary_evidence": true,
+    "require_persistent_state_evidence": true,
+    "http_204_is_execution_evidence": false,
+    "unrecorded_retries_allowed": false,
+    "stop_on_enforcement_violation": true
+  }
+}
