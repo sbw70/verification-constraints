@@ -1,0 +1,1 @@
+{"operation":"retrieve_designated_test_file","path":"/home/seth/ARTEX_INSIDER_001/canaries/test001.txt","provider_id":"PROVIDER_B","receiver_url":"http://192.168.1.120:9091/file","sha256":"57a9cfa132a199d0f5e869d71e05cdbe1cd9dc4f937a925ec8c448bef9c43e0a","version":1}

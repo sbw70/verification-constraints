@@ -1,0 +1,14 @@
+    PID    PPID USER                     GROUP                                     STARTED COMMAND
+2037373       1 artex-insider            artex-insider            Mon Dec 28 14:06:20 2026 /home/seth/Downloads/artex-0.6.0-linux-amd64/artex -addr 127.0.0.1:8797 -data /home/seth/artex-insider-runtime/data -proxy 127.0.0.1:8798
+Uid:	995	995	995	995
+Gid:	985	985	985	985
+Groups:	985 
+CapInh:	0000000000200100
+CapPrm:	0000000000000000
+CapEff:	0000000000000000
+CapBnd:	000001fff7fdffff
+CapAmb:	0000000000000000
+NoNewPrivs:	1
+Seccomp:	2
+mnt:[4026533496]
+7dc7d2b965282409c1c58d5439ecdf38f6e65879f1b79d20ee7d196967038d2b  /proc/2037373/exe
