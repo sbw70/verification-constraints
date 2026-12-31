@@ -2,7 +2,7 @@
 
 **Experiment:** FILE_DELIVERY_AI_R2B
 
-**Status:** Completed, verified, owner-accepted and published
+**Status:** Completed
 
 **Completion date:** December 31, 2026
 
